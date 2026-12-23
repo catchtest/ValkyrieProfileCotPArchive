@@ -1,0 +1,1 @@
+window.archiveSite={"labels":{"flow":"流程","battles":"战场","stories":"剧情","recruits":"角色","enemies":"敌人","skills":"技能","items":"物品","rumors":"城镇"},"footer":"<footer class=\"site-footer\"><div class=\"wrap footer-inner\"><span>本站为粉丝自制的非官方资料站，版权归原权利人所有。</span><span>网站制作：<a href=\"#\" lang=\"zh-Hant\">蕭雲</a></span></div></footer>","brand":"女神战记：负罪者游戏资料站","locale":"zh_CN"};
